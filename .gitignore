@@ -1,0 +1,8 @@
+# Explicitly admit each deliverable after review. Child directories can extend this list.
+*
+!/.gitignore
+!/README.md
+!/specs/
+/specs/*
+!/specs/product.md
+!/specs/acceptance.md
