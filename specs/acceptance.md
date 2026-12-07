@@ -10,6 +10,8 @@ For each requirement record reference build, input hash, units, preconditions, e
 4. Cancel once mid-generation and repeat after a failed input. Confirm the original master and prior successful result are recoverable. Repeat the accepted configuration after reopening the project.
 5. Print representative tooling; measure the fit and seam and perform the intended casting or fixture test. Record stock, material, printer settings, photos, failure and corrective iteration.
 
+For the first owner visual review, use one detailed sculpted candle master on both builds. Match scale, camera and input settings. Present the assembled mold, exploded halves, a section through the cavity and a close-up of the hardest release feature alongside the exported parts. Record the owner's verdict separately from slicer and physical results.
+
 ## Gate criteria
 
 - **Discovery** — Every observed workflow, user control, default, input, output, manual stage and error has a row or an explicit unresolved disposition. Internal helpers can share a documented user-facing test. Every unreachable feature records version/tier and the verification boundary.

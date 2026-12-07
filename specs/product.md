@@ -1,4 +1,4 @@
-# Desktop mold design requirements · draft 0.1
+# blendX desktop mold design requirements · draft 0.1
 
 A maker starts with a master mesh, defines how the part will fill and release, generates printable tooling, inspects the assembly and exports individual parts. The release target is functional coverage of the observed reference build. Each requirement remains proposed until a test records its result. Reconcile the inventory whenever further controls appear.
 
